@@ -4,7 +4,7 @@ Junior at USF studying Data Science. Quant Research Intern at Baker Street Advis
 
 My math background covers linear algebra, stochastic processes, Markov chains, and SVD. I apply it in Python and SQL on real financial data. I sourced this internship cold as a freshman, relocated cross-country for college, and negotiated my own scholarship.
 
-I am most interested in statistical arbitrage and alpha research — specifically how signals decay, when models break, and what the data is actually telling you versus what you want it to say. I think carefully about what makes a result robust versus overfit. Outside of markets I play competitive tennis, which has taught me more about handling variance than most coursework has.
+I am most interested in statistical arbitrage and alpha research, how signals decay, when models break, and what the data is actually telling you versus what you want it to say. I think carefully about what makes a result robust versus overfit. Outside of markets I play competitive tennis, which has taught me more about handling variance than most coursework has.
 
 ---
 
