@@ -1,4 +1,4 @@
-Junior at USF studying Data Science. Quant Research Intern at Baker Street Advisors.
+Junior at USF studying Data Science and Economics. AI & Quant Research Intern @Intelletus Partners.
 
 My math background covers linear algebra, stochastic processes, Markov chains, and SVD. I apply it in Python and SQL on real financial data. I sourced this internship cold as a freshman, relocated cross-country for college, and negotiated my own scholarship.
 
